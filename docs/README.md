@@ -1,7 +1,7 @@
 <!-- BEGIN ZUKU OFFICIAL BRAND -->
 <!-- markdownlint-disable MD033 MD041 -->
 <p align="center">
-  <a href="https://docs.zuzunza.com/">
+  <a href="https://zuku.kr/">
     <picture>
       <source media="(prefers-color-scheme: dark)"
         srcset="../docs/branding/zuku-logo-dark.png">
@@ -22,7 +22,8 @@
 | --- | --- |
 | HTML5 게임 ZIP을 로컬에서 ZWF2로 컴파일하고 검사하기 | [시작하기](getting-started.md) |
 | 공개 저장소 중 맞는 도구와 계약 찾기 | [저장소 지도](repository-map.md) |
-| 실제 ZUKU 서비스 API 연동하기 | [ZUKU API 가이드](https://docs.zuzunza.com/) |
+| ZGIS 스크립트로 2D·3D 게임 만들기 | [ZGIS 개발 문서](https://docs.zuzunza.com/) |
+| 실제 ZUKU 서비스 API 연동하기 | [ZUKU API 가이드](https://docs.zuzunza.com/authentication/) |
 | ZWF2와 이전 ZWF 바이너리 형식, 실행 경계 이해하기 | [공개 아키텍처](architecture.md) |
 | ZUKU 공식 로고와 문서 글꼴 원칙 확인하기 | [브랜드·타이포그래피](brand.md) |
 | 버그 수정이나 문서 변경 제안하기 | [기여 안내](../CONTRIBUTING.md) |
